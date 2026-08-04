@@ -26,7 +26,7 @@ Operasyonel İyileştirme: Banka Kartı ile ödeme yapan müşterilerin memnuniy
 Hiper-Yerel Hedefleme: En güçlü gelir kombinasyonu İstanbul - Elektronik eşleşmesidir. Reklam ve lojistik (depo optimizasyonu) yatırımlarının ağırlıklı olarak bu kombinasyona yönlendirilmesi ROI'yi doğrudan artıracaktır.
 
 Çalıştırma
-git clone https://github.com/KULLANICI_ADIN/ecommerce-data-analysis.git
+
 pip install pandas matplotlib seaborn
 python veri_bilimi_final.py
 
